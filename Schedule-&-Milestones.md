@@ -43,5 +43,5 @@ well. **- Due: 03/08/2024**
 * Milestone 5 – Home page progress charts: The home page will have progress charts (fitness and/ or weight progress charts) displayed to the user. Associated documentation will be produced. **-Due: 04/05/2024** 
 * Milestone 6 – UI Polish: The UI will be improved **-Due: 04/12/2024**
 * Thorough testing: Perform thorough testing to make sure final product is ready to go **-Due: 04/19/2024** 
-* Documentation polish: Make sure all required documentation and code is completed, nicely formatted, and ready for prokect completion. **-Due: 04/26/2024** 
+* Documentation polish: Make sure all required documentation and code is completed, nicely formatted, and ready for project completion. **-Due: 04/26/2024** 
 * Project Completion date **-Due: 05/02/2024**
